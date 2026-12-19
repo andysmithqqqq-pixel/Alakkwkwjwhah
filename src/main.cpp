@@ -128,8 +128,11 @@ class $modify(LocksOptionsLayer, OptionsLayer) {
         auto menu = CCMenu::create();
         menu->setPosition({0.f, 0.f});
 
+        // invisible but tappable button
+        auto spr = CCSprite::createWithSpriteFrameName("GJ_button_01.png");
+        spr->setOpacity(0);
         auto btn = CCMenuItemSpriteExtra::create(
-            ButtonSprite::create("Locks"),
+            spr,
             this,
             menu_selector(LocksOptionsLayer::onLocks)
         );
