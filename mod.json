@@ -1,0 +1,13 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "android": "2.2081",
+    "win": "2.2081"
+  },
+  "version": "v1.0.1",
+  "id": "user.locks",
+  "name": "Locks",
+  "developer": "user",
+  "description": "Lock levels and the editor from the options menu.",
+  "tags": ["utility"]
+}
